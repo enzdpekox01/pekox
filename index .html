@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Prank Web</title>
+  <style>
+    body {
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding-top: 50px;
+    }
+    h1 {
+      color: red;
+      font-size: 40px;
+    }
+    img {
+      max-width: 80%;
+      display: none; /* awalnya disembunyiin */
+      margin: 20px auto;
+    }
+    .made {
+      margin-top: 30px;
+      font-size: 18px;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+  <h1>Klik tombol di bawah ini!</h1>
+  <button onclick="jumpscare()">Klik Aku</button>
+  <img id="scary" src="https://i.ibb.co/rZG0z0n/monkey.png" alt="prank">
+  <div class="made">'Dibuat oleh Enzd Pekox'</div>
+
+  <script>
+    function jumpscare() {
+      let img = document.getElementById("scary");
+      img.style.display = "block";
+
+      // mainin suara
+      let audio = new Audio("https://www.myinstants.com/media/sounds/kunti.mp3");
+      audio.play();
+
+      // bikin layar getar
+      document.body.style.background = "red";
+      setTimeout(() => document.body.style.background = "black", 500);
+    }
+  </script>
+</body>
+</html>
